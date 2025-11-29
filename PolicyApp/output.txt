@@ -1,0 +1,110 @@
+
+Output and how to run this program:-
+
+
+I ran my console application and tested all menu options.
+
+1.Compilation done successfully using javac.
+
+2.Program runs using java MainApp.
+
+3.I added multiple policy holders using user input.
+
+4.I displayed all policy holders along with their calculated maturity values.
+
+5.I tested the high-value policy feature, which correctly lists policies over ₹1,00,000.
+
+6.Finally, I exited the program using choice 4.
+
+
+output-
+
+E:\java content ducat\PolicyApp>javac PolicyHolder.java MainApp.java
+
+E:\java content ducat\PolicyApp>java MainApp
+
+===== Policy Holder Management System =====
+1. Add New Policy Holder
+2. Show All Policy Holders with Maturity Value
+3. Show High Value Policies (> 1,00,000)
+4. Exit
+Enter your choice: 1
+Enter Policy ID: 101
+Enter Name: krishan
+Enter Investment Amount: 200000
+Enter Years in Force: 3
+Policy added successfully!
+
+===== Policy Holder Management System =====
+1. Add New Policy Holder
+2. Show All Policy Holders with Maturity Value
+3. Show High Value Policies (> 1,00,000)
+4. Exit
+Enter your choice: 2
+
+--- All Policy Holders ---
+Policy ID: 101
+Name: krishan
+Investment: 200000.0
+Years in Force: 3
+Future Value: 251942.40000000002
+----------------------------------------------
+
+===== Policy Holder Management System =====
+1. Add New Policy Holder
+2. Show All Policy Holders with Maturity Value
+3. Show High Value Policies (> 1,00,000)
+4. Exit
+Enter your choice: 1
+Enter Policy ID: 102
+Enter Name: anurag
+Enter Investment Amount: 300000
+Enter Years in Force: 2
+Policy added successfully!
+
+===== Policy Holder Management System =====
+1. Add New Policy Holder
+2. Show All Policy Holders with Maturity Value
+3. Show High Value Policies (> 1,00,000)
+4. Exit
+Enter your choice: 1
+Enter Policy ID: 103
+Enter Name: aayush
+Enter Investment Amount: 500000
+Enter Years in Force: 1
+Policy added successfully!
+
+===== Policy Holder Management System =====
+1. Add New Policy Holder
+2. Show All Policy Holders with Maturity Value
+3. Show High Value Policies (> 1,00,000)
+4. Exit
+Enter your choice: 3
+
+--- High Value Policies (Investment > 1,00,000) ---
+Policy ID: 101
+Name: krishan
+Investment: 200000.0
+Years in Force: 3
+Future Value: 251942.40000000002
+----------------------------------------------
+Policy ID: 102
+Name: anurag
+Investment: 300000.0
+Years in Force: 2
+Future Value: 349920.00000000006
+----------------------------------------------
+Policy ID: 103
+Name: aayush
+Investment: 500000.0
+Years in Force: 1
+Future Value: 540000.0
+----------------------------------------------
+
+===== Policy Holder Management System =====
+1. Add New Policy Holder
+2. Show All Policy Holders with Maturity Value
+3. Show High Value Policies (> 1,00,000)
+4. Exit
+Enter your choice: 4
+Exiting program...
